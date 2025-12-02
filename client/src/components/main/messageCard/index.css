@@ -1,0 +1,57 @@
+.message {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  margin: auto;
+  margin-bottom: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+  width: 98%;
+}
+
+.message.sender {
+  align-self: flex-end;
+  background-color: var(--button-background);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.message.receiver {
+  align-self: flex-start;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+  color: var(--text-muted-color);
+  transition: color 0.3s;
+}
+
+.message-sender {
+  font-weight: bold;
+  color: var(--button-background);
+  transition: color 0.3s;
+}
+
+.message-time {
+  font-size: 0.8rem;
+  color: var(--text-muted-color);
+  transition: color 0.3s;
+}
+
+.message-body {
+  font-size: 1rem;
+  color: var(--text-color);
+  transition: color 0.3s;
+  line-height: 1.5;
+  word-wrap: break-word;
+}

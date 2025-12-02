@@ -1,0 +1,7 @@
+.form {
+  background-color: var(--background-color);
+  transition: background-color 0.3s, color 0.3s;
+  padding: 20px;
+  width: 60%; /* Adjust as per requirement */
+  margin: 20px auto; /* Centers the form on the page */
+}

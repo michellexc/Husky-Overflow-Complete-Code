@@ -1,0 +1,103 @@
+.answer_question_meta {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.ansButton {
+  margin: 2% 0 2% 2%;
+  position: absolute;
+  left: 40px;
+}
+
+.answer_page_wrapper {
+  margin-left: 18%;
+  margin-top: 6%;
+  margin-bottom: 10%;
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+
+.a_container {
+  display: grid;
+  grid-template-areas:
+    "menu content content content content content"
+    "footer1 show show footer user user"
+    "footer1 comments comments comments comments comments"
+    "answers answers answers answers answers answers";
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  gap: 5px;
+  padding: 30px;
+}
+.a_container > div {
+  padding: 10px;
+}
+.a_container > div.header {
+  grid-area: header;
+  text-align: left;
+}
+.a_container > div.menu {
+  grid-area: menu;
+  align-self: center;
+  justify-items: center;
+}
+.a_container > div.content {
+  grid-area: content;
+  align-self: start;
+  margin-right: 5vw;
+}
+.a_container > div.content h3 {
+  margin-top: 0;
+  margin-left: 0;
+}
+
+.a_container > div.answers h3 {
+  margin: 0;
+  padding: 0;
+}
+
+.a_container > div.footer {
+  grid-area: footer;
+}
+
+.a_container > div.user_meta {
+  grid-area: user;
+  justify-self: end;
+  margin-right: 5vw;
+}
+
+.a_container > div.user_meta span {
+  font-size: 12px;
+}
+
+.author-username {
+  transition: color 0.3s ease;
+  cursor: 'pointer'
+}
+
+.author-username:hover {
+  color: #03b6fc;
+}
+
+.a_container > div.show {
+  grid-area: show;
+  align-self: end;
+}
+.a_container > div.footer1 {
+  grid-area: footer1;
+}
+.a_container > div.comments {
+  grid-area: comments;
+  margin-right: 5vw;
+}
+.a_container > div.answers {
+  grid-area: answers;
+}
+.dot {
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}

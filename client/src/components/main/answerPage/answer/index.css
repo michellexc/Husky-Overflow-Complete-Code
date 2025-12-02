@@ -1,0 +1,34 @@
+/* All the CSS related to answers Page */
+.answer {
+  display: flex;
+  flex-direction: row;
+  border-bottom: var(--border-color) 1px dashed;
+  transition: border-color 0.3s; /* Smooth transition for theme changes */
+}
+
+.answerText {
+  width: 75%;
+}
+
+.answerAuthor {
+  margin-left: 5%;
+}
+
+.answer_author {
+  color: var(--error-color) !important;
+  transition: color 0.3s; /* Smooth transition for theme changes */
+}
+
+.author_username {
+  color: var(--error-color) !important;
+  transition: color 0.3s; /* Smooth transition for theme changes */
+}
+
+.answer_page_wrapper {
+  margin-left: 18%;
+  margin-top: 6%;
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  right: 0;
+}

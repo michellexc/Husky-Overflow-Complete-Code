@@ -1,0 +1,12 @@
+.user-card-container {
+  flex: 2;
+}
+
+.user_page_wrapper {
+  margin-left: 18%;
+  margin-top: 6%;
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  right: 0;
+}

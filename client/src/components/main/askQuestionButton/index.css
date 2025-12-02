@@ -1,0 +1,7 @@
+.add_question {
+    background-color: var(--button-background) !important;
+    margin: 30px;
+    margin-left: 100px;
+    position: relative;
+    right: 4vw;
+}

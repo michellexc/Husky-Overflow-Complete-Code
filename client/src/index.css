@@ -1,0 +1,185 @@
+/* Global styles*/
+* {
+  font-family: Roboto, sans-serif;  
+}
+
+html {
+  height: 99%;
+}
+
+h1 {
+  font-weight: 700;
+}
+
+h2 {
+  font-weight: 600;
+}
+
+h3 {
+  font-weight: 300;
+}
+
+h4 {
+  font-weight: 300;
+}
+
+h5 {
+  font-weight: 300;
+}
+
+h6 {
+  font-weight: 300;
+}
+
+p {
+  font-weight: 200;
+}
+
+strong {
+  font-weight: 750;
+}
+
+
+:root {
+  --background-color: #f9f9f9;
+  --text-color: #333333;
+  --button-background: #0078d4;
+  --button-hover: #005a9e;
+  --button-active: #003a6d;
+  --border-color: #d1d1d1;
+  --shadow-color: rgba(0, 0, 0, 0.15);
+  --error-color: #d32f2f;
+  --error-hover-color: #821b1b; 
+  --success-hover-color: #388e3c;
+  --question-author-color: #0056b3;
+}
+
+.light {
+  --background-color: #ffffff;
+  --text-color: #000000;
+  --button-background: #0078d4;
+  --button-hover: #005a9e;
+  --button-active: #003a6d;
+  --border-color: #d1d1d1;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --error-color: #d32f2f;
+  --error-hover-color: #913030; 
+  --success-hover-color: #388e3c;
+  --question-author-color: #0056b3;
+}
+
+.dark {
+  --background-color: #1e1e1e;
+  --text-color: #e0e0e0;
+  --button-background: #1e88e5;
+  --button-hover: #1565c0;
+  --button-active: #0d47a1;
+  --border-color: #444444;
+  --shadow-color: rgba(255, 255, 255, 0.1);
+  --error-color: #e57373;
+  --error-hover-color: #b35b5b; 
+  --success-hover-color: #66bb6a;
+  --question-author-color: #66bb6a;
+}
+
+body.colorblind-mode-protanopia {
+  --button-background: #4682b4; 
+  --button-hover: #5a9bd4; 
+  --button-active: #2c6ba0; 
+  --border-color: #888888;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --error-color: #ffa500;
+  --error-hover-color: #a3741d; 
+  --success-hover-color: #5a9bd4; 
+  --question-author-color: #4682b4; 
+}
+
+body.colorblind-mode-deuteranopia {
+  --button-background: #ff8c00; 
+  --button-hover: #e59400; 
+  --button-active: #cc6600;
+  --border-color: #888888;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --error-color: #ba55d3;
+  --error-hover-color: #77298a;
+  --success-hover-color: #e59400;
+  --question-author-color: #ff8c00;
+}
+
+body.colorblind-mode-tritanopia {
+  --button-background: #d32f2f;
+  --button-hover: #b51719;
+  --button-active: #8a1213; 
+  --border-color: #888888;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --error-color: #388e3c;
+  --error-hover-color: #124d15;
+  --success-hover-color: #66bb6a;
+  --question-author-color: #d32f2f;
+}
+
+body.colorblind-mode-high-contrast {
+  --background-color: #000000;
+  --text-color: #ffffff;
+  --button-background: #e7c400;
+  --button-hover: #cccc00;
+  --button-active: #999900;
+  --border-color: #ffffff;
+  --shadow-color: rgba(255, 255, 255, 0.2);
+  --error-color: #ff4500;
+  --error-hover-color: #ab3205;
+  --success-hover-color: #32cd32;
+  --question-author-color: #ffd700;
+}
+
+/*
+MUI Global Overrides
+*/
+.MuiInputBase-input {
+  color: var(--text-color) !important;
+}
+
+.MuiOutlinedInput-root {
+  border-color: var(--border-color) !important; 
+}
+
+.MuiOutlinedInput-root.Mui-focused {
+  border-color: var(--border-color) !important;
+}
+
+.MuiFormHelperText-root {
+  color: var(--text-color) !important;
+}
+
+.MuiToggleButton-root {
+  background-color: white !important;
+  border: 1px solid #8f8f8f !important;
+}
+
+.MuiToggleButton-root.Mui-selected,
+.MuiToggleButton-root:hover {
+  background-color: #c2c2c2 !important;
+  border: 1px solid #8f8f8f !important;
+  color: rgba(var(--text-color), 0.5) !important;
+}
+
+.MuiDivider-root {
+  background-color: var(--border-color) !important;
+}
+
+.label.Mui-focused {
+color: white !important;
+}
+
+.MuiOutlinedInput-root {
+  .Mui-focused fieldset {
+    border-color: white;
+  }
+}
+
+.helper-text {
+  color: var(--muted-text-color) !important;
+}
+
+
+

@@ -1,0 +1,131 @@
+.custom-button {
+  color: white !important;
+  background-color: var(--button-background) !important;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.dm_page_wrapper {
+  margin-left: 18%;
+  margin-top: 6%;
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+
+.custom-button:hover {
+  background-color: var(--button-hover) !important;
+  color: white !important;
+}
+
+.custom-input {
+  border: 1px solid var(--border-color) !important;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: var(--background-color);
+  color: var(--text-color) !important;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.direct-message-container {
+  display: flex;
+  height: 100vh;
+  gap: 16px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.chats-list h3 {
+  font-weight: 400;
+}
+
+.chat-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--background-color);
+  transition: background-color 0.3s, color 0.3s;
+  border: 0.2px solid var(--border-color);
+  box-shadow: 0.1px 2px 4px rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+  padding: 16px;
+  box-shadow: 0 4px 6px var(--shadow-color);
+}
+
+.chat-container h2 {
+  font-weight: 400;
+  margin-bottom: 16px;
+  font-size: 20px;
+  color: var(--text-muted-color);
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  border-radius: 0;
+  padding: 10px;
+  margin-bottom: 16px;
+  background-color: var(--background-color);
+  transition: background-color 0.3s, color 0.3s;
+  max-height: 400px;
+}
+
+.chat-message {
+  margin-bottom: 10px;
+}
+
+.chat-message strong {
+  color: var(--button-background);
+}
+
+.message-input {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.chats-list {
+  width: 30%;
+  background-color: var(--background-color);
+  transition: background-color 0.3s, color 0.3s;
+  padding: 16px;
+}
+
+.chats-list h2 {
+  font-size: 18px;
+  margin-bottom: 16px;
+  color: var(--text-muted-color);
+}
+
+.chats-list-card:hover {
+  background-color: var(--button-hover);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.create-panel {
+  margin-bottom: 16px;
+  padding: 16px;
+  background-color: var(--background-color);
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 8px;
+}
+
+.create-panel p {
+  margin-bottom: 8px;
+  color: var(--text-muted-color);
+}
+
+.direct-message-error {
+  color: var(--error-color);
+  font-weight: bold;
+  margin-top: 15px;
+}

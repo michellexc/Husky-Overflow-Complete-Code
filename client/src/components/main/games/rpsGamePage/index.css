@@ -1,0 +1,96 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Button Specific Classes */
+  .btn-move {
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.2s ease;
+    margin-right: 10px;
+  }
+
+  .rps_page_wrapper {
+    margin-left: 22%;
+    box-sizing: border-box;
+    position: absolute;
+    left: 0;
+    right: 0;
+}
+  
+  .btn-move:hover {
+    background: #0056b3;
+  }
+  
+  .btn-move:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+  }
+  
+  button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+  }
+  
+  .rps-game-move {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+  }
+
+  .moves {
+    justify-content: space-around;
+  }
+  
+  .rps-game-move h3 {
+    font-size: 20px;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  .rps-game-move button {
+    padding: 8px 16px;
+  }
+
+  /* Game Details Layout */
+.game-details {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.game-details h2 {
+  font-weight: 400;
+  font-size: 20px;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.game-rules h2 {
+  font-weight: 400;
+}
+
+.game-details h3 {
+  font-weight: 400;
+}

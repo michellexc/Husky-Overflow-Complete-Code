@@ -1,0 +1,22 @@
+.user {
+  display: flex;
+  flex-direction: row;
+}
+
+.userStats {
+  color: #bbbbbb;
+  text-align: right;
+  width: 30%;
+}
+
+.user_mid {
+  margin-left: 2rem;
+  margin-top: auto;
+  margin-bottom: auto;
+  width: 60%;
+}
+
+.userUsername {
+  color: var(--error-color);
+  cursor: pointer;
+}

@@ -1,0 +1,19 @@
+.chats-list-card {
+  padding: px;
+  margin: 20px !important;
+  position: relative;
+  background-color: var(--button-background) !important;
+  color: white !important;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.chats-list-card:hover {
+  color: white !important;
+  background-color: var(--button-hover) !important;
+}
+
+.chat-chip {
+  color: var(--text-color) !important;
+}

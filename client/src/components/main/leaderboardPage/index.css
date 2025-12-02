@@ -1,0 +1,88 @@
+/* Container and general layout */
+.leaderboard {
+  padding: 20px;
+}
+
+.leaderboard_page_wrapper {
+  margin-left: 18%;
+  margin-top: 6%;
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+
+/* Search input */
+.search-input {
+  margin-bottom: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 30px;
+  padding: 10px;
+  background-color: lightgray;
+  border: none; 
+}
+
+/* Rank selector */
+.rank-select {
+  margin-bottom: 20px;
+  padding: 8px;
+}
+
+/* Table styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background-color: var(--background-color, #f4f4f4);
+  color: var(--text-color, #000);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Tab buttons */
+.tab-buttons {
+  margin-bottom: 20px;
+}
+
+.tab-buttons button {
+  margin-right: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+}
+
+.tab-buttons button.active,
+.tab-buttons button:hover {
+  font-weight: 500;
+}
+
+/* User selection dropdown for graph view */
+.user-select {
+  margin-bottom: 20px;
+}
+
+.user-select label {
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+.user-select select {
+  padding: 8px;
+  border: 1px solid #ddd;
+  background-color: #fff;
+  border-radius: 4px;
+}
+
+/* Chart container for the graph view */
+.chart-container {
+  max-width: 600px;
+  margin: auto;
+}

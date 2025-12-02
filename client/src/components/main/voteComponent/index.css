@@ -1,0 +1,32 @@
+.vote-container {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+}
+
+.vote-button {
+  padding: 0.5rem;
+  margin-right: 0.5rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.125rem;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  cursor: pointer;
+  outline: none;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.vote-button-upvoted {
+  background-color: var(--success-hover-color);
+  color: var(--text-color);
+}
+
+.vote-button-downvoted {
+  background-color: var(--error-color);
+  color: var(--text-color);
+}
+
+.vote-count {
+  margin-left: 0.5rem;
+  color: var(--text-color);
+}

@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+}
+
+.chat_page_wrapper {
+  margin-left: 18%;
+  margin-top: 6%;
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+
+.chat-room {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  margin: auto;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px var(--shadow-color);
+}
+
+.chat-header {
+  background-color: var(--button-background);
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  font-weight: 300;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 5px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background-color: var(--background-color);
+  border-radius: 0;
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.user-name {
+  font-weight: bold;
+  margin-right: 5px;
+  color: var(--button-background);
+  transition: color 0.3s;
+}
+
+.message-input {
+  display: flex;
+  padding: 10px;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.message-textbox {
+  flex: 1;
+  padding: 10px;
+  border-radius: 4px;
+  margin-right: 10px;
+  width: 100%;
+  resize: none;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.message-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.send-button {
+  border: none;
+  background-color: var(--button-background) !important;
+  color: white !important;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.send-button:hover {
+  background-color: var(--button-hover) !important;
+}
+
+.error-message {
+  color: var(--error-color);
+  font-size: 0.85rem;
+  margin-left: 10px;
+  background-color: rgba(255, 0, 0, 0.1);
+  padding: 5px 10px;
+  border: 1px solid var(--error-color);
+  border-radius: 4px;
+  display: inline-block;
+  white-space: nowrap;
+}

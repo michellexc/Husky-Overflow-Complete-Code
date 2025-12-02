@@ -1,0 +1,27 @@
+.input_title {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.input_hint {
+  font-size: 14px;
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+  margin-bottom: 5px;
+  font-style: italic;
+  margin-left: 10px;
+}
+
+.input_input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+}
+
+.input_error {
+  color: var(--error-color);
+  margin-bottom: 20px;
+}

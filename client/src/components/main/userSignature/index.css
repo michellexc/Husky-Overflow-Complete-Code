@@ -1,0 +1,22 @@
+.user-signature {
+  margin-top: 0px;
+  padding: 0px;
+  border-top: 1px solid var(--border-color);
+  font-style: italic;
+  color: var(--text-color);
+}
+
+.signature-text {
+  margin-bottom: 4px;
+}
+
+.signature-image img {
+  max-width: 200px;
+  max-height: 80px;
+  object-fit: contain;
+}
+
+.signature-image {
+  margin-top: 2px;
+  margin-bottom: 0px;
+}
