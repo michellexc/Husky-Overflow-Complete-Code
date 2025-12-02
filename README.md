@@ -35,7 +35,7 @@ You’ll need to create `.env` files in both the `client` and `server` directori
 2. Create a file named `.env`.
 3. Add the following lines:
 
-  `MONGODB_URI=mongodb+srv://cokerm:lFdfP5rZ2SZzUSpj@db-cs4530-spring25-111.e8uez.mongodb.net`
+ ###password
 
 `CLIENT_URL=http://localhost:3000`
 
